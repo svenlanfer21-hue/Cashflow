@@ -1,11 +1,11 @@
+name: Cashflow APK
+
 on:
   workflow_dispatch:
 
 concurrency:
   group: cashflow-apk-build
   cancel-in-progress: false
-
-jobs:
 
 jobs:
   build:
@@ -70,4 +70,5 @@ jobs:
           name: Cashflow-Signed-APK
           path: signed/Cashflow.apk
           if-no-files-found: error
-concurrency: 
+defaults:
+  
