@@ -70,5 +70,3 @@ jobs:
           name: Cashflow-Signed-APK
           path: signed/Cashflow.apk
           if-no-files-found: error
-defaults:
-  
